@@ -1,0 +1,55 @@
+* {
+  font-family: "Source Code Pro", monospace;  
+}
+
+body {
+    font-family: "Source Code Pro", monospace;
+    background-color: #f4f5f7;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+header {
+    background-color: #cf3bbc;
+    padding: 10px 20px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#board {
+    display: flex;
+    overflow-x: auto;
+    padding: 20px;
+    gap: 15px;
+    flex-grow: 1;
+    align-items: flex-start;
+}
+
+/* List Styling */
+.option {
+    background-color: rgb(52, 219, 219);
+    border-radius: 5px;
+    width: 280px;
+    min-width: 280px;
+    display: flex;
+    flex-direction: column;
+    max-height: 100%;
+    box-shadow: 4px 4px black;
+}
+
+.option:hover {
+    box-shadow: 1px 1px black;
+}
+
+.option-header {
+    padding: 10px 15px;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+    color: black;
+    text-decoration: none;
+}

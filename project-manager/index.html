@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Task Board</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <h3>Task Board</h3>
+    </header>
+
+    <div id="board">
+        <div class="list" id="todo">
+            <div class="list-header">
+                To Do <button class="delete-list-btn" onclick="removeList(this)">&times;</button>
+            </div>
+            <div class="tasks-container" ondrop="drop(event)" ondragover="allowDrop(event)">
+                <div class="card" draggable="true" ondragstart="drag(event)" id="task1">
+                    Buy groceries <button class="delete-card-btn" onclick="removeTask(this)">&times;</button>
+                </div>
+            </div>
+            <button class="add-card-btn" onclick="addTask(this)">+ Add a card</button>
+        </div>
+
+        <div class="list" id="doing">
+            <div class="list-header">
+                Doing <button class="delete-list-btn" onclick="removeList(this)">&times;</button>
+            </div>
+            <div class="tasks-container" ondrop="drop(event)" ondragover="allowDrop(event)">
+            </div>
+            <button class="add-card-btn" onclick="addTask(this)">+ Add a card</button>
+        </div>
+
+        <div class="list" id="done">
+            <div class="list-header">
+                Done <button class="delete-list-btn" onclick="removeList(this)">&times;</button>
+            </div>
+            <div class="tasks-container" ondrop="drop(event)" ondragover="allowDrop(event)">
+            </div>
+            <button class="add-card-btn" onclick="addTask(this)">+ Add a card</button>
+        </div>
+
+        <button class="add-list-main-btn" onclick="addList()">+ Add another list</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
